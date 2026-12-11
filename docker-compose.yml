@@ -1,0 +1,13 @@
+services:
+  shrigurucharitra-registration:
+    build: .
+    container_name: shrigurucharitra-registration
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      NEXT_PUBLIC_APP_URL: ${NEXT_PUBLIC_APP_URL}
+      NEXT_PUBLIC_SUPABASE_URL: ${NEXT_PUBLIC_SUPABASE_URL}
+      SUPABASE_SECRET_KEY: ${SUPABASE_SECRET_KEY}
+      ADMIN_API_TOKEN: ${ADMIN_API_TOKEN}
+    ports:
+      - "3000:3000"
