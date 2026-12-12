@@ -15,7 +15,7 @@ Next.js + TypeScript + Supabase PostgreSQL starter for the Marathi Guru Charitra
 
 ## Supabase setup
 Project URL is preconfigured as `https://tuobvmxogkhbilvrscpj.supabase.co`.
-Run `supabase/migrations/001_initial_schema.sql`, then `002_add_tenants.sql`, then `003_add_akurdi_address.sql` in the Supabase SQL Editor. The migrations add Kendra-aware capacity and the `आकुर्डी` address option without modifying unrelated tables. Existing rows are assigned to `bijalinagar` by default; change those values before production if necessary. Back up production data and review all migrations before execution.
+Run `supabase/migrations/001_initial_schema.sql`, then `002_add_tenants.sql`, `003_add_akurdi_address.sql` and `004_add_more_addresses.sql` in the Supabase SQL Editor. The migrations add Kendra-aware capacity and address options without modifying unrelated tables. Existing rows are assigned to `bijalinagar` by default; change those values before production if necessary. Back up production data and review all migrations before execution.
 
 ## Environment
 Copy `.env.example` to `.env.local` and set:
