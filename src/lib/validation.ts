@@ -5,7 +5,7 @@ export const registrationSchema = z.object({
  fullName:z.string().trim().min(2).max(120),
  mobileNumber:z.string().regex(/^[6-9][0-9]{9}$/),
  gender:z.enum(["महिला","पुरुष"]),
- address:z.enum(["बिजलीनगर","वाल्हेकर वाडी","चिंचवड","इतर"]),
+ address:z.enum(["आकुर्डी","बिजलीनगर","वाल्हेकर वाडी","चिंचवड","इतर"]),
  customAddress:z.string().max(200).optional().default(""),
  parayanBatch:z.enum(["पहाटे ५:००","सकाळी ८:००","NA"]),
  praharSlot:z.enum(["08-09","09-10","10-11","11-12","12-13","13-14","14-15","15-16","16-17","17-18","18-19","19-20","NA"])
